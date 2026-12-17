@@ -34,18 +34,6 @@ Here are some cool things I’ve built:
 
 ---
 
-## ⚡ GitHub Stats  
-<p align="center">
-  <img width="420" src="https://streak-stats.demolab.com?user=rafsanalhad&theme=highcontrast&hide_border=true" alt="GitHub Streak" />
-  <img width="420" src="https://github-readme-stats.vercel.app/api?username=rafsanalhad&theme=vision-friendly-dark&show_icons=true&rank_icon=github&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafsanalhad&layout=compact&theme=vision-friendly-dark&hide_border=true" />
-</p>
-
----
-
 ## 🟩 Contributions  
 <p align="center">
   <picture>
