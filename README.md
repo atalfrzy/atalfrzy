@@ -30,7 +30,7 @@ Here are some cool things I’ve built:
 
 - 🎮 [![Itch.io](https://img.shields.io/badge/Games-Itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://Attaalfarizi.itch.io/) – All of my indie games & experiments  
 - 🌐 [![Portfolio](https://img.shields.io/badge/Website-Portfolio-2694E8?style=flat-square&logo=vercel&logoColor=white)](https://biodata-atta.netlify.app) – Built with Next.js & TailwindCSS  
-- 🔐 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-2D2D2D?style=flat-square&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/Attaalfarizi) – Cyber security journey  
+- 🔐 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-2D2D2D?style=flat-square&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/attaerpeel) – Cyber security journey  
 
 ---
 
