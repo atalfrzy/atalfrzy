@@ -64,10 +64,10 @@ I work across frontend and backend projects — **Laravel + MySQL** for recordin
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=atalfrzy&show_icons=true&hide_border=true&bg_color=090713&title_color=FF3E9D&text_color=F5F0F7&icon_color=FF9B42&ring_color=783BCE&include_all_commits=true" alt="GitHub profile stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=atalfrzy&show_icons=true&hide_border=true&bg_color=090713&title_color=FF3E9D&text_color=F5F0F7&icon_color=FF9B42&ring_color=783BCE" alt="GitHub profile stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atalfrzy&layout=compact&hide_border=true&bg_color=090713&title_color=FF3E9D&text_color=F5F0F7" alt="Most used programming languages" />
 
-<img src="https://streak-stats.demolab.com?user=atalfrzy&hide_border=true&background=090713&ring=FF3E9D&fire=FF9B42&currStreakLabel=F5F0F7&sideLabels=F5F0F7&dates=AAA4B8" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=atalfrzy&hide_border=true&background=090713&ring=FF3E9D&fire=FF9B42&currStreakLabel=F5F0F7&sideLabels=F5F0F7&dates=AAA4B8&currStreakNum=F5F0F7&sideNums=F5F0F7&stroke=783BCE" alt="GitHub contribution streak" />
 
 </div>
 
