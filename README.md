@@ -1,176 +1,121 @@
- 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                 ATTA ALFARIZI PROFILE                    -->
-<!-- ═══════════════════════════════════════════════════════ -->
+ <div align="center">
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B10,50:103D30,100:16A36A&height=220&section=header&text=ATTA%20ALFARIZI&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20DIGITAL%20EXPERIENCES&descSize=13&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F0D&height=180&section=header&text=ATTA%20ALFARIZI&fontSize=48&fontColor=E8F5EC&fontAlignY=45&desc=DEVELOPER%20%2F%20INDONESIA&descSize=12&descColor=39D98A&descAlignY=70" width="100%" />
 
 <br/>
 
-<a href="https://github.com/Attaalfarizi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=39D98A&center=true&vCenter=true&repeat=true&width=550&height=45&lines=Junior+Developer+%7C+Indonesia;Web+Development+%26+Creative+Coding;Game+Development+Enthusiast;Always+Building.+Always+Learning." alt="Typing SVG" />
-</a>
+**I build things on the internet. Sometimes beyond it.**
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-080B10?style=for-the-badge&logo=github&logoColor=39D98A)](https://github.com/Attaalfarizi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-080B10?style=for-the-badge&logo=vercel&logoColor=39D98A)](https://biodata-atta.netlify.app)
-[![Itch.io](https://img.shields.io/badge/Itch.io-080B10?style=for-the-badge&logo=itch.io&logoColor=39D98A)](https://Attaalfarizi.itch.io/)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Attaalfarizi&style=flat-square&color=16A36A&label=PROFILE+VIEWS" />
+[PORTFOLIO](https://biodata-atta.netlify.app) &nbsp; / &nbsp; [PROJECTS](https://github.com/Attaalfarizi?tab=repositories) &nbsp; / &nbsp; [CONTACT](https://www.linkedin.com/in/atta_024/)
 
 </div>
 
 ---
 
-## `01 / ABOUT ME`
+### 01 — INTRODUCTION
 
-```typescript
-const atta = {
-  name: "Atta Alfarizi",
-  location: "Indonesia 🇮🇩",
-  role: "Junior Developer",
+I'm Atta, a developer from Indonesia.
 
-  interests: [
-    "Web Development",
-    "Game Development",
-    "Cybersecurity"
-  ],
+I spend most of my time experimenting with code, building web applications, and exploring interactive experiences.
 
-  currentlyLearning: [
-    "Express.js",
-    "Next.js",
-    "Python"
-  ],
+I like projects that start as an idea and turn into something people can actually use.
 
-  mindset: "Build. Learn. Improve. Repeat."
-};
-```
-
-I enjoy turning ideas into functional digital experiences.
-
-My interests revolve around building web applications, experimenting with interactive games, and exploring cybersecurity.
-
-I believe the best way to learn programming is to build real projects, solve problems, and keep experimenting.
+Currently exploring the intersection of web development, 3D graphics, and game development.
 
 ---
 
-## `02 / TECH ARSENAL`
+### 02 — WHAT I WORK WITH
 
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python" />
-
-**FRAMEWORKS & LIBRARIES**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,tailwind,bootstrap" />
-
-**DATABASE & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,figma" />
-
-**GAME DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=threejs,unity" />
-
-</div>
+| AREA | TECHNOLOGIES |
+|:--|:--|
+| Languages | JavaScript, TypeScript, PHP, Python |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express.js, Laravel |
+| Database | MySQL, PostgreSQL, MongoDB |
+| Creative | Three.js, Blender |
+| Tools | Git, GitHub, VS Code |
 
 ---
 
-## `03 / SELECTED PROJECTS`
+### 03 — SELECTED WORK
 
-A collection of things I build, explore, and experiment with.
+**01 / WEB DEVELOPMENT**
 
-| PROJECT | DESCRIPTION | FOCUS |
-|---|---|---|
-| 🎟️ Concert Ticket Platform | A web application concept for concert ticket management. | Web Development |
-| ✂️ Barber Shop System | A barber shop application with service and booking functionality. | Full-Stack |
-| 🎮 Quest of Knowledge | An educational adventure game concept with interactive quizzes. | Game Development |
-| 🏎️ Three.js Racing | An experimental 3D racing game with a city environment. | Three.js |
-| ⌨️ Atta Portfolio CLI | A personal portfolio experience inside the terminal. | TypeScript / Node.js |
+Concert Ticket Platform
 
-<div align="center">
+A project exploring concert ticket management and web application development.
 
-<a href="https://Attaalfarizi.itch.io/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_GAMES-16A36A?style=for-the-badge&logo=itch.io&logoColor=white" />
-</a>
+**02 / APPLICATION DEVELOPMENT**
 
-<a href="https://github.com/Attaalfarizi?tab=repositories">
-  <img src="https://img.shields.io/badge/ALL_REPOSITORIES-111820?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+Barber Shop System
 
-</div>
+An application concept focused on barber shop services and management.
 
----
+**03 / GAME DEVELOPMENT**
 
-## `04 / GITHUB ANALYTICS`
+Three.js Racing
 
-<div align="center">
+An exploration of 3D environments, racing mechanics, and interactive experiences on the web.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Attaalfarizi&show_icons=true&hide_border=true&bg_color=080B10&title_color=39D98A&icon_color=39D98A&text_color=E6EDF3&rank_icon=github" />
+**04 / EXPERIMENTAL**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Attaalfarizi&layout=compact&hide_border=true&bg_color=080B10&title_color=39D98A&text_color=E6EDF3" />
+Quest of Knowledge
+
+An educational adventure game concept combining exploration and interactive quizzes.
+
+**05 / TERMINAL**
+
+Atta Portfolio CLI
+
+A terminal-based personal portfolio built with TypeScript and Node.js.
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Attaalfarizi&theme=transparent&hide_border=true&ring=39D98A&fire=39D98A&currStreakLabel=39D98A&sideLabels=E6EDF3&dates=8B949E" />
-
-</div>
+[Explore all repositories →](https://github.com/Attaalfarizi?tab=repositories)
 
 ---
 
-## `05 / CURRENTLY EXPLORING`
+### 04 — CURRENTLY
 
-- Building better web applications with React and TypeScript.
-- Exploring backend development with Express.js and Next.js.
-- Experimenting with 3D environments and game development.
-- Learning more about cybersecurity through hands-on practice.
-
----
-
-## `06 / BEYOND THE CODE`
-
-When I'm away from the keyboard, I enjoy:
-
-- 🎸 Watching punk concerts.
-- 🎮 Exploring games and interactive experiences.
-- 💻 Experimenting with new technologies.
+- Developing with React and TypeScript.
+- Exploring backend architecture with Express.js.
+- Experimenting with Three.js and 3D environments.
+- Learning Python and cybersecurity fundamentals.
 
 ---
 
-## `07 / LET'S CONNECT`
+### 05 — GITHUB ACTIVITY
 
 <div align="center">
 
-Interested in technology, creative projects, or collaboration?
-
-Let's connect.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/atta_024/">
-  <img src="https://img.shields.io/badge/LinkedIn-0B1118?style=for-the-badge&logo=linkedin&logoColor=39D98A" />
-</a>
-<a href="https://www.instagram.com/attaaa_024">
-  <img src="https://img.shields.io/badge/Instagram-0B1118?style=for-the-badge&logo=instagram&logoColor=39D98A" />
-</a>
-<a href="https://biodata-atta.netlify.app">
-  <img src="https://img.shields.io/badge/Website-0B1118?style=for-the-badge&logo=googlechrome&logoColor=39D98A" />
-</a>
-<a href="https://tryhackme.com/p/attaerpeel">
-  <img src="https://img.shields.io/badge/TryHackMe-0B1118?style=for-the-badge&logo=tryhackme&logoColor=39D98A" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=Attaalfarizi&show_icons=true&hide_border=true&bg_color=0B0F0D&title_color=39D98A&icon_color=39D98A&text_color=E8F5EC" width="75%" />
 
 <br/><br/>
 
-**"Code is not just about writing instructions. It's about creating possibilities."**
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Attaalfarizi&layout=compact&hide_border=true&bg_color=0B0F0D&title_color=39D98A&text_color=E8F5EC" width="55%" />
+
+</div>
+
+---
+
+### 06 — OUTSIDE THE EDITOR
+
+Punk concerts, games, music, and random technical experiments.
+
+---
+
+### 07 — FIND ME
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/atta_024/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/attaaa_024) &nbsp; · &nbsp; [Portfolio](https://biodata-atta.netlify.app) &nbsp; · &nbsp; [Itch.io](https://Attaalfarizi.itch.io/) &nbsp; · &nbsp; [TryHackMe](https://tryhackme.com/p/attaerpeel)
 
 <br/>
 
-<img src="https://
+<sub>DESIGNED WITH INTENTION. BUILT THROUGH EXPERIMENTATION.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F0D&height=55&section=footer" width="100%" />
+
+</div>
