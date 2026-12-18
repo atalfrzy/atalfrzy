@@ -1,121 +1,54 @@
- <div align="center">
+﻿<div align="center">
 
-<img src="./assets/vice-city-banner.png" width="100%" alt="Atta Alfarizi - Vice City" />
+<img src="https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz" width="100%" alt="Vice City at night" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=24&duration=2500&pause=800&color=FF4FA3&center=true&vCenter=true&width=650&height=55&lines=WELCOME+TO+VICE+CITY;ATTA+ALFARIZI+%2F+INDONESIA;WEB+DEVELOPER+%2F+GAME+DEVELOPER;THE+CITY+NEVER+SLEEPS." />
+<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=27&duration=2600&pause=900&color=FF4FA3&center=true&vCenter=true&width=760&height=60&lines=ATTA+ALFARIZI+%2F+INDONESIA;WEB+DEVELOPER+%2F+GAME+DEVELOPER;BUILDING+WORLDS+AFTER+DARK;THE+CITY+NEVER+SLEEPS." alt="Atta Alfarizi — developer" />
 
-<br/>
+**Developer from Indonesia · Web · Games · 3D**
 
-[ PORTFOLIO ](https://biodata-atta.netlify.app) &nbsp; ◆ &nbsp;
-[ PROJECTS ](https://github.com/Attaalfarizi?tab=repositories) &nbsp; ◆ &nbsp;
-[ ITCH.IO ](https://Attaalfarizi.itch.io/)
+[PORTFOLIO](https://biodata-atta.netlify.app)　◆　[PROJECTS](https://github.com/atalfrzy?tab=repositories)　◆　[ITCH.IO](https://atalfrzy.itch.io/)
 
-</div>
-
----
-
-<div align="center">
-
-# 🌴 WELCOME TO MY WORLD
-
-*Not every mission is about reaching the destination.*
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:ff4fa3,50:8be9fd,100:ffd166" width="100%" alt="" />
 
 </div>
 
-## ━━━ 01 / THE PLAYER
+## 🌴 VICE CITY / PLAYER PROFILE
 
-**ATTA ALFARIZI**
+I build web applications, experiment with 3D environments, and make interactive games. Right now, I’m exploring React, TypeScript, Express, Next.js, Three.js, Python, and cybersecurity.
 
-Developer from Indonesia.
+## 🏎️ SELECTED MISSIONS
 
-I enjoy building web applications, experimenting with 3D environments, and creating interactive games.
+| PROJECT | WHAT I'M BUILDING |
+|:--|:--|
+| [Concert Ticket Platform](https://github.com/atalfrzy?tab=repositories) | A web app for concert ticket management. |
+| [Barber Shop System](https://github.com/atalfrzy?tab=repositories) | An application for barber services and management. |
+| [Three.js Racing](https://github.com/Fakturesaa/GameThreeJs) | A browser based 3D racing game with drift, AI racers, and interactive tracks. |
+| [Quest of Knowledge](https://github.com/atalfrzy?tab=repositories) | An educational adventure game concept with exploration and quizzes. |
+| [Atta Portfolio CLI](https://github.com/atalfrzy?tab=repositories) | A terminal portfolio built with TypeScript and Node.js. |
 
-Currently exploring new technologies and turning ideas into real projects.
-
-## ━━━ 02 / MY GARAGE
+## 🧰 THE GARAGE
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,php,laravel,python,mysql,postgres,mongodb,tailwind,threejs,unity,blender,git,github,vscode&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,php,laravel,python,mysql,postgres,mongodb,tailwind,threejs,unity,blender,git,github,vscode&theme=dark&perline=7" alt="Tools and technologies" />
 
 </div>
 
-## ━━━ 03 / MISSIONS
+## 🌃 AFTER HOURS
+
+Punk shows, music, games, interactive worlds, and late night experiments.
+
+## 📡 FIND ME
 
 <div align="center">
 
-<img src="./assets/concert.png" width="100%" alt="Concert Ticket Project" />
+<a href="https://github.com/atalfrzy"><img src="https://img.shields.io/badge/GITHUB-130D20?style=for-the-badge&logo=github&logoColor=FF4FA3" alt="GitHub" /></a>
+<a href="https://www.instagram.com/attaaa_024"><img src="https://img.shields.io/badge/INSTAGRAM-130D20?style=for-the-badge&logo=instagram&logoColor=FF4FA3" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/atta_024/"><img src="https://img.shields.io/badge/LINKEDIN-130D20?style=for-the-badge&logo=linkedin&logoColor=FF4FA3" alt="LinkedIn" /></a>
+<a href="https://tryhackme.com/p/attaerpeel"><img src="https://img.shields.io/badge/TRYHACKME-130D20?style=for-the-badge&logo=tryhackme&logoColor=FF4FA3" alt="TryHackMe" /></a>
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=20&duration=3000&pause=1000&color=FF4FA3&center=true&vCenter=true&width=600&height=48&lines=VICE+CITY+NEVER+SLEEPS.;SEE+YOU+ON+THE+NEXT+MISSION." alt="See you on the next mission" />
 
-### CONCERT TICKET PLATFORM
-
-A web application project focused on concert ticket management.
-
----
-
-<div align="center">
-
-<img src="./assets/barber.png" width="100%" alt="Barber Shop Project" />
-
-</div>
-
-### BARBER SHOP SYSTEM
-
-An application project for barber shop services and management.
-
----
-
-<div align="center">
-
-<img src="./assets/racing.png" width="100%" alt="Three.js Racing Game" />
-
-</div>
-
-### THREE.JS RACING
-
-An experimental 3D racing game with interactive environments.
-
----
-
-### QUEST OF KNOWLEDGE
-
-An educational adventure game concept featuring exploration and interactive quizzes.
-
-### ATTA PORTFOLIO CLI
-
-A terminal-based portfolio built with TypeScript and Node.js.
-
-<div align="center">
-
-[ EXPLORE ALL MISSIONS →](https://github.com/Attaalfarizi?tab=repositories)
-
-</div>
-
-## ━━━ 04 / CURRENTLY IN THE CITY
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=bold&size=15&duration=2500&pause=900&color=FF9B42&center=false&vCenter=true&width=600&height=100&lines=%3E+Building+with+React+and+TypeScript;%3E+Exploring+Express.js+and+Next.js;%3E+Experimenting+with+Three.js;%3E+Learning+Python+and+Cybersecurity" />
-
-## ━━━ 05 / BEYOND THE MISSION
-
-- Punk concerts.
-- Games and interactive worlds.
-- Music and technology.
-- Late-night coding experiments.
-
-## ━━━ 06 / FIND ME
-
-<div align="center">
-
-<a href="https://github.com/Attaalfarizi"><img src="https://img.shields.io/badge/GITHUB-130D20?style=for-the-badge&logo=github&logoColor=FF4FA3"/></a>
-<a href="https://www.instagram.com/attaaa_024"><img src="https://img.shields.io/badge/INSTAGRAM-130D20?style=for-the-badge&logo=instagram&logoColor=FF4FA3"/></a>
-<a href="https://www.linkedin.com/in/atta_024/"><img src="https://img.shields.io/badge/LINKEDIN-130D20?style=for-the-badge&logo=linkedin&logoColor=FF4FA3"/></a>
-<a href="https://tryhackme.com/p/attaerpeel"><img src="https://img.shields.io/badge/TRYHACKME-130D20?style=for-the-badge&logo=tryhackme&logoColor=FF4FA3"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=22&duration=3000&pause=1000&color=FF4FA3&center=true&vCenter=true&width=550&height=50&lines=VICE+CITY+NEVER+SLEEPS.;SEE+YOU+ON+THE+NEXT+MISSION." />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:10002B,50:F72585,100:FF9E00&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:10002B,50:F72585,100:FF9E00&section=footer&animation=twinkling" width="100%" alt="Neon sunset footer" />
 
 </div>
