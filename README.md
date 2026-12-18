@@ -1,8 +1,6 @@
 ﻿<div align="center">
 
-<a href="https://www.youtube.com/watch?v=VQRLujxTm3c"><img src="https://img.youtube.com/vi/VQRLujxTm3c/maxresdefault.jpg" width="100%" alt="Tonton Grand Theft Auto VI Trailer 2 — Rockstar Games" /></a>
-
-<a href="https://www.youtube.com/watch?v=VQRLujxTm3c"><img src="https://img.shields.io/badge/▶_WATCH_THE_TRAILER-CLICK_TO_ENTER_VICE_CITY-ff4fa3?style=for-the-badge&labelColor=120c20" alt="Watch GTA VI Trailer 2" /></a>
+<img src="https://media1.tenor.com/m/tRhJ34n1Kt0AAAAC/gta-6-trailer-2.gif" width="100%" alt="Cuplikan animasi Grand Theft Auto VI Trailer 2, Jason dan Lucia di Vice City" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=30&duration=2600&pause=850&color=FF4FA3&center=true&vCenter=true&width=820&height=65&lines=ATTA+ALFARIZI+%2F+INDONESIA;WEB+DEVELOPER+%2F+GAME+DEVELOPER;I+BUILD+THINGS+THAT+MOVE;THE+CITY+NEVER+SLEEPS." alt="Atta Alfarizi — web and game developer" />
 
