@@ -7,9 +7,7 @@
 
 [▶ Watch the full 15s hero video](https://github.com/atalfrzy/atalfrzy/raw/main/assets/vice-city-hero.mp4)
 
-<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=30&duration=2600&pause=900&color=FF3E9D&center=true&vCenter=true&width=820&height=62&lines=ATTA+ALFARIZI+%2F+INDONESIA;FULLSTACK+DEVELOPER+%2F+GAME+DEVELOPER;BUILDING+DIGITAL+EXPERIENCES+FROM+INDONESIA." alt="Atta Alfarizi — Fullstack Developer / Game Developer" />
-
-**FULLSTACK DEVELOPER · GAME DEVELOPER · BLITAR, INDONESIA**
+<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=30&duration=2400&pause=800&color=FF3E9D&center=true&vCenter=true&width=820&height=62&lines=ATTA+ALFARIZI+%2F+INDONESIA;FULLSTACK+DEVELOPER+%2F+GAME+DEVELOPER;BUILDING+DIGITAL+EXPERIENCES+FROM+INDONESIA.;BLITAR+%C2%B7+INDONESIA" alt="Atta Alfarizi — Fullstack Developer / Game Developer from Blitar, Indonesia" />
 
 [PORTFOLIO](https://biodata-atta.netlify.app)　◆　[PROJECTS](https://github.com/atalfrzy?tab=repositories)　◆　[ITCH.IO](https://atalfrzy.itch.io/)　◆　[EMAIL](mailto:attaerpeel@gmail.com)
 
